@@ -1,3 +1,5 @@
+## Introduction
+
 The `auto-selection` parameter allows for the plugin to immediately render steps into a pipeline, instead of only responding to a `block` step with user-initiated execution.
 
 This can look like the following in `pipeline.yaml`:
@@ -29,6 +31,8 @@ steps:
     agents:
       queue: ${AGENT}
 ```
+
+## Problem
 
 Now, when you push _to any branch_, `deploy-steps.yml` will be templated out for both `production-us` and `production-eu`. Depending on your environment and how the plugin is being used, this may be undesired.
 
